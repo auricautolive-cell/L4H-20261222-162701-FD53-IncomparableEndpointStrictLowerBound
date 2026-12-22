@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For an antichain of size two with distinct endpoints, the ordinary ratio is two and the normalized ratio one, both strictly above the corresponding bounds. The minimum allowed order is two.",
+      "clause": "main",
+      "conclusion": "The cross-multiplied inequality is strict by the equality characterization when comparison is excluded. Dividing by the positive product of extension counts gives the ratio bound and rescaling gives the second assertion.",
+      "definitions": "LinExt uses order-preserving bijections from the finite induced subtype to a finite initial segment. Every finite partial order has a linear extension and the empty order has exactly one, so the ratios on the stated endpoints have positive denominators.",
+      "dependencies": "The target definitions use Nat.card on the finite subtype of permutations and ordinary real arithmetic. The archived author theorems are explicitly identified in Appendix A, but are not imported into the new statement.",
+      "hypotheses": "Endpoints requires distinct elements, one minimal and the other maximal inside the finite subset, and Incomp excludes both possible weak comparisons. These are precisely the premises inherited from the source.",
+      "nonvacuity": "The same two-element antichain supplies a valid incomparable minimal and maximal pair, so the quantified hypothesis is realizable.",
+      "quantifiers": "All partial orders and finite induced subsets, with both endpoints chosen in the subset, are universally quantified; no ambient finiteness restriction is needed.",
+      "scope_and_credit": "Benoit Vignali, fixed first edition, Section 6. The main weak bound and equality case are credited to the author and the underlying Chan and Pak question as specified in the introduction and Appendix A.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f56d2f74f5fdfb4016b507d76c5b4035a95498dd5c53ac46e541e12262ceeaea",
+  "repository": "lean4human/L4H-20261222-162701-FD53-IncomparableEndpointStrictLowerBound",
+  "reviewer_operation": "site-review-ujwCwpZZoPFwhvLRBi1S9fich1i88YHi99PP-HKSKkY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The strict inequality for incomparable endpoints follows from the source proof Step 1. Equivalently the weak inequality of Appendix A and its precise equality condition imply strictness when the endpoints are incomparable. The normalization is multiplication by the positive factor given by one less than the order divided by the order. All corresponding hypotheses, finite orders, counting functions, conclusion and boundary cases are present in the standalone Lean statement.",
+  "source_digest": "bb6f14692dfb9168ad477c611cde506d51d6601acac4a098aa4d6270639b419b",
+  "target_id": "proposition"
+}

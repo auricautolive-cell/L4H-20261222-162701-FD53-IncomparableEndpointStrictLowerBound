@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "edbcc6d2b745b0a75b5a8ebb7359a31bb439d0b761ffe60ea8eb1d0d1ae401d2",
-      "source": {
-        "revision": "7069d97200fd95dccc0cefacae286ad44e4007e2",
-        "path": "README.md",
-        "sha256": "bb6f14692dfb9168ad477c611cde506d51d6601acac4a098aa4d6270639b419b",
-        "authors": [
-          "Benoît Vignali"
-        ],
-        "locator": "Section 6, Remark 3, page 4, strict lower bound",
-        "prior_credit": "Vignali gives this result in the discussion of incomparable pairs. Swee Hong Chan and Igor Pak had posed the earlier general endpoint problem."
-      },
       "reading": {
         "en": {
           "statement": "If $x$ and $y$ are incomparable, then $R(P;x,y)>n/(2(n-1))$ and $r(P;x,y)>1/2$.",
@@ -35,7 +23,43 @@
           "title": "不可比端点的严格下界",
           "value": "区分已知严格界与猜想中的最优界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "For n=2 the antichain gives R=2 and r=1.",
+        "correspondence": {
+          "conclusion": "If $x$ and $y$ are incomparable, then $R(P;x,y)>n/(2(n-1))$ and $r(P;x,y)>1/2$.",
+          "correspondence": "The two Finset erasures are induced deletions. Division uses real numbers. Every finite partial order has a linear extension, so both factors in the denominator are positive. For n=2 the antichain gives R=2 and r=1.",
+          "definitions": "LinExt uses bijections from the finite subset to the initial segment of natural numbers respecting strict order. numLE counts them via Nat.card. R uses the two endpoint deletions and their joint deletion. The function r multiplies R by (n−1)/n.",
+          "hypotheses": "Endpoints restricts minimality and maximality to the finite carrier. Incomp excludes both directions.",
+          "reviewer": "site-review-ujwCwpZZoPFwhvLRBi1S9fich1i88YHi99PP-HKSKkY",
+          "scope": "Section 6, Remark 3, page 4, strict lower bound in the pinned edition.",
+          "source_statement": "If $x$ and $y$ are incomparable, then $R(P;x,y)>n/(2(n-1))$ and $r(P;x,y)>1/2$."
+        },
+        "dependencies": "Definitions of finite orders and endpoint ratios on pages 1 and 2. The target assumes no correlation theorem. The written argument is cited separately.",
+        "domains": "Let $e(S)$ count linear extensions of a finite poset $S$, with $e(\\varnothing)=1$. Let $n=|P|\\ge 2$ and let $x,y$ be distinct, respectively minimal and maximal in $P$. All deletions are induced orders. Put $R(P;x,y)=e(P)e(P-x-y)/(e(P-x)e(P-y))$ and $r(P;x,y)=(n-1)R(P;x,y)/n$. Suppress $x,y$ when fixed.",
+        "evidence": {
+          "audit_sha256": "1a0d8193e3158aa6149397b12d6e8c2d664eadbe40345dd2248943fcd341be36",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f56d2f74f5fdfb4016b507d76c5b4035a95498dd5c53ac46e541e12262ceeaea"
+        },
+        "nonvacuity": "For n=2 the antichain gives R=2 and r=1.",
+        "preparer": "site-publication-7069d97200fd95dccc0cefacae286ad44e4007e2",
+        "reviewer": "site-review-ujwCwpZZoPFwhvLRBi1S9fich1i88YHi99PP-HKSKkY",
+        "source_sha256": "bb6f14692dfb9168ad477c611cde506d51d6601acac4a098aa4d6270639b419b",
+        "target_digest": "edbcc6d2b745b0a75b5a8ebb7359a31bb439d0b761ffe60ea8eb1d0d1ae401d2"
+      },
+      "source": {
+        "authors": [
+          "Benoît Vignali"
+        ],
+        "locator": "Section 6, Remark 3, page 4, strict lower bound",
+        "path": "README.md",
+        "prior_credit": "Vignali gives this result in the discussion of incomparable pairs. Swee Hong Chan and Igor Pak had posed the earlier general endpoint problem.",
+        "revision": "7069d97200fd95dccc0cefacae286ad44e4007e2",
+        "sha256": "bb6f14692dfb9168ad477c611cde506d51d6601acac4a098aa4d6270639b419b"
+      },
+      "state": "ready",
+      "target_digest": "edbcc6d2b745b0a75b5a8ebb7359a31bb439d0b761ffe60ea8eb1d0d1ae401d2"
     }
   }
 }

@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261222-162701-FD53-IncomparableEndpointStrictLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "edbcc6d2b745b0a75b5a8ebb7359a31bb439d0b761ffe60ea8eb1d0d1ae401d2",
+      "source": {
+        "revision": "7069d97200fd95dccc0cefacae286ad44e4007e2",
+        "path": "README.md",
+        "sha256": "bb6f14692dfb9168ad477c611cde506d51d6601acac4a098aa4d6270639b419b",
+        "authors": [
+          "Benoît Vignali"
+        ],
+        "locator": "Section 6, Remark 3, page 4, strict lower bound",
+        "prior_credit": "Vignali gives this result in the discussion of incomparable pairs. Swee Hong Chan and Igor Pak had posed the earlier general endpoint problem."
+      },
+      "reading": {
+        "en": {
+          "statement": "If $x$ and $y$ are incomparable, then $R(P;x,y)>n/(2(n-1))$ and $r(P;x,y)>1/2$.",
+          "title": "Strict bound at incomparable endpoints",
+          "value": "Separate the known strict estimate from the proposed sharp one."
+        },
+        "zh": {
+          "statement": "若 $x$ 与 $y$ 不可比，则 $R(P;x,y)>n/(2(n-1))$ 且 $r(P;x,y)>1/2$。",
+          "title": "不可比端点的严格下界",
+          "value": "区分已知严格界与猜想中的最优界。"
+        }
+      }
+    }
+  }
 }
